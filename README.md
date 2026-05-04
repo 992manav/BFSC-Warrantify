@@ -15,6 +15,14 @@ Watch the full project walkthrough and live demonstration:
 > 🔗 [https://www.loom.com/share/06756f2267c1458a8182a2b46f603392](https://www.loom.com/share/06756f2267c1458a8182a2b46f603392)
 
 ---
+![alt text](<Screenshot (1132).png>)
+
+![alt text](<Screenshot (1134).png>)
+
+![alt text](<Screenshot (1137).png>)
+
+![alt text](<Screenshot (1140).png>)
+
 
 ## 🏗 System Architecture Diagram
 
