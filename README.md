@@ -23,7 +23,7 @@ Watch the full project walkthrough and live demonstration:
 
 ![alt text](<Screenshot (1140).png>)
 
-
+![alt text](archi.png)
 ## 🏗 System Architecture Diagram
 
 Warrantify utilizes a modern Web3 architecture, splitting responsibilities between a traditional Web2 backend (for metadata and user experience) and a Web3 smart contract (for immutable state and logic).
@@ -190,6 +190,6 @@ The application should now be accessible at `http://localhost:3000`.
 
 ## ✨ Contributors
 
-- **Manav**
-- **Gagan**
-- **Shivam**
+- **Manav-23ucs639**
+- **Gagan-23ucs576**
+- **Shivam-23ucs705**
